@@ -1,0 +1,1 @@
+console.log("hello application of node 1")
